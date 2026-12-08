@@ -1,0 +1,25 @@
+.app-shell {
+  --header-space: 5rem;
+  position: relative;
+  height: 100vh;
+  height: 100dvh;
+  background: #061b2b;
+}
+
+.screen-scroll {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: auto;
+  padding-top: var(--header-space);
+}
+
+.screen-backdrop { padding-top: 0; }
+.screen-scroll main { flex: 1; background: var(--canvas); outline: none; }
+.screen-scroll footer { background: var(--canvas); }
+.screen-backdrop main { display: flex; background: #041523; }
+.screen-backdrop main > section { flex: 1; }
+
+@media (max-width: 760px) {
+  .app-shell { --header-space: 7.25rem; }
+}

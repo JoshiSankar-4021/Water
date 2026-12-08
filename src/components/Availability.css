@@ -1,0 +1,21 @@
+.availability {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.25rem, 4vw, 4rem);
+}
+.locator { padding: clamp(1.15rem, 3vw, 2.25rem); background: var(--surface); border: 1px solid var(--line); border-radius: .6rem; }
+.locator form button { grid-column: auto; }
+.availability { align-items: start; }
+.availability > div:first-child > p:not(.eyebrow) { max-width: 35ch; color: var(--muted); }
+.locator form { grid-template-columns: minmax(0, 1fr) auto; align-items: end; }
+.locator .filters { margin-top: 1rem; }
+.location-result { border-top: 1px solid var(--line); margin-top: 1rem; padding-top: 1rem; }
+.location-result p { margin: .5rem 0 1rem; }
+
+@media (max-width: 960px) {
+  .locator form { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 760px) {
+  .availability { grid-template-columns: minmax(0, 1fr); }
+}

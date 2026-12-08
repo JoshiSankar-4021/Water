@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Explore Water, a bottled drinking water brand, and plan your next bulk order." />
+    <title>Water | Bottled drinking water</title>
+  </head>
+  <body>
+    <div id="root">
+      <main style="max-width: 32rem; margin: 4rem auto; padding: 0 1.25rem; font-family: system-ui, sans-serif">
+        <h1>Water</h1>
+        <p>The demo is loading.</p>
+        <p id="local-file-help" hidden>To open the demo, run <code>npm.cmd run dev</code> in the project folder and visit the Local URL printed in the terminal.</p>
+        <noscript>Enable JavaScript to view the Water demo.</noscript>
+      </main>
+    </div>
+    <script>
+      if (location.protocol === 'file:') {
+        document.querySelector('#local-file-help').hidden = false;
+      }
+    </script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

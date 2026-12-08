@@ -1,0 +1,16 @@
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  padding: 1.15rem var(--gutter);
+}
+footer a:hover { color: var(--blue); }
+footer { border-top: 1px solid var(--line); justify-content: flex-start; }
+.site-footer nav { display: flex; flex-wrap: wrap; gap: .75rem 1.3rem; }
+footer p { margin: 0 0 0 auto; color: var(--muted); font-size: .875rem; }
+
+@media (max-width: 760px) {
+  footer p { margin-left: 0; }
+}
